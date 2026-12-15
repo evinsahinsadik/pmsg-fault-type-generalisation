@@ -1,0 +1,88 @@
+# Central configuration of the pipeline. Every constant used by the experiments of the paper is
+# defined here; the defaults reproduce the published results. Do not change them unless you want
+# to run a different experiment.
+
+data:
+  # PMSG-3phase-Dataset (Tominaga et al., Data in Brief, 2025)
+  # https://github.com/InnovaPower/MitDev-Eletrica  (folder PMSG-3phase-Dataset)
+  # DOI: 10.5281/zenodo.15741561
+  dir: data/PMSG-3phase-Dataset
+  fs: 20000                      # sampling frequency (Hz)
+
+output:
+  results: results               # predictions, fold tables and summaries of every run
+  cache: results/_feature_cache  # feature matrices (recomputed if missing)
+  tables: tables
+  figures: figures
+
+signals:
+  # never used as model inputs (reveal the fault directly or describe the test bench)
+  forbidden: [Ifault, Fault_relay, t, Package_loss, General_Header]
+  channel_sets:
+    abc: [Ia, Ib, Ic]
+    abc_dq: [Ia, Ib, Ic, Id, Iq]
+    paper: [Ia, Ib, Ic, Id, Iq, Iq_ref, Action_pi_d, Action_pi_q]   # proposed 8-channel set
+    elec14: [Va_ref, Vb_ref, Vc_ref, Vd_conv, Vq_conv, Da, Db, Dc, Va, Vb, Vc, Vd, Vq, Vdc]
+    opd5: [Torq_ele, Torq_mec, Spd, Theta_est, Theta_mea]
+
+segments:
+  skip_s: 0.15        # fault interval starts this long after relay onset
+  tail_s: 0.10        # segments that run to the end of the record stop this long before it
+  baseline: [0.05, 0.50]   # healthy reference interval (s)
+
+features:
+  win_s: 0.1
+  overlap: 0.5
+  stat_names: [mean, std, rms, min, max, p2p, skew, kurt, crest]
+  band_sets:
+    hz4:  {type: hz, edges: [0, 50, 400, 2500, 8000]}
+    hz6:  {type: hz, edges: [0, 50, 200, 800, 2500, 5500, 8000]}
+    hz8:  {type: hz, edges: [0, 25, 100, 400, 1500, 2500, 4000, 5500, 8000]}
+    hz12: {type: hz, edges: [0, 25, 50, 100, 200, 400, 800, 1500, 2500, 4000, 5500, 7000, 8000]}
+    hz16: {type: hz, edges: [0, 25, 50, 75, 100, 150, 200, 300, 400, 600, 800, 1200, 1500, 2500, 4000, 5500, 8000]}
+    hz8_2k5: {type: hz, edges: [0, 25, 50, 100, 200, 400, 800, 1500, 2500], limit: 2500}
+    ord12: {type: order, edges: [0, 0.5, 1.5, 2.5, 3.5, 5.5, 7.5, 12.5, 20.5, 37.5, 62.5, 92.5, 130]}
+  nested_band_candidates: [hz4, hz6, hz8, hz12, hz16]
+
+models:
+  lr_grid:
+    - {penalty: l1, C: 0.01}
+    - {penalty: l1, C: 0.1}
+    - {penalty: l1, C: 1}
+    - {penalty: l2, C: 0.01}
+    - {penalty: l2, C: 0.1}
+    - {penalty: l2, C: 1}
+    - {penalty: l2, C: 10}
+    - {penalty: l2, C: 100}
+  rf_grid:
+    max_depth: [null, 10]
+    max_features: [sqrt, 0.3]
+    min_samples_leaf: [1, 2]
+  fixed_lr: {penalty: l1, C: 1.0}                     # data-integrity analysis, importance
+  fixed_rf: {max_depth: 10, max_features: 0.3, min_samples_leaf: 2, min_samples_split: 2}
+
+evaluation:
+  seed: 0
+  inner_folds: 4
+  case_folds: 6
+  rf_inner_trees: 200     # RF trees during the inner (nested) search
+  rf_final_trees: 500     # RF trees of the final model of each outer fold
+  rf_seeds: [0, 1, 2, 3, 4]
+  rf_trees_data_integrity: 300   # the data-integrity analysis (Table 5) was run with 300 trees
+  rf_trees_importance: 300       # grouped permutation importance (Fig. 11); verified against the archived run
+  bootstrap_resamples: 2000
+  bootstrap_seed: 0
+  permutations: 200
+  permutation_seed: 1
+  importance_repeats: 20
+
+deep_learning:
+  models: [cnn1d, cnn_bilstm, resnet1d]
+  fs: [5000, 20000]
+  seeds: [0, 1, 2, 3, 4]
+  grid: {lr: [0.001, 0.0003], dropout: [0.1, 0.3]}
+  epochs: 60
+  patience: 12
+  batch_size: 32
+  weight_decay: 0.0001
+  validation_ops: 2

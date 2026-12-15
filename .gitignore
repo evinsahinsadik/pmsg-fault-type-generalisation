@@ -1,0 +1,10 @@
+/results/
+/tables/
+/figures/
+/data/
+__pycache__/
+*.pyc
+/VERIFICATION_REPORT.md
+/VERIFICATION_REPORT_*.md
+/run_log*.txt
+*.log

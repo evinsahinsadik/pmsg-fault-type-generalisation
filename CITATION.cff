@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below and the PMSG-3phase-Dataset."
+title: "Stator fault-type classification in a PMSG across operating points: analysis code"
+type: software
+license: MIT
+authors:
+  - family-names: Canseven
+    given-names: Hüseyin Tayyer
+    affiliation: "Lappeenranta-Lahti University of Technology (LUT University), Finland"
+  - family-names: Şahin Sadık
+    given-names: Evin
+    affiliation: "Kütahya Dumlupınar University, Turkey"
+preferred-citation:
+  type: article
+  title: "Generalising Stator Fault Classification in PMSGs for Wind Energy Conversion Systems Across Unseen Operating Points"
+  authors:
+    - family-names: Canseven
+      given-names: Hüseyin Tayyer
+    - family-names: Şahin Sadık
+      given-names: Evin
+  journal: "Wind Energy"
+  status: submitted
+references:
+  - type: dataset
+    title: "PMSG-3phase-Dataset"
+    authors:
+      - name: "Tominaga et al."
+    doi: 10.5281/zenodo.15741561
+    url: "https://github.com/InnovaPower/MitDev-Eletrica"

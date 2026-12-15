@@ -1,0 +1,2405 @@
+# Numbers reported in the manuscript and where they come from (paths relative to results/).
+- id: T6.LR.filecv.mean
+  where_in_paper: Table 6, File-group CV, LR
+  value: 0.977
+  from: summary
+  path: main/filecv_lr_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.LR.filecv.sd
+  where_in_paper: Table 6, File-group CV, LR (SD)
+  value: 0.014
+  from: summary
+  path: main/filecv_lr_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.LR.loo_op.mean
+  where_in_paper: Table 6, LOO-OP, LR
+  value: 0.977
+  from: summary
+  path: main/loo_op_lr_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.LR.loo_op.sd
+  where_in_paper: Table 6, LOO-OP, LR (SD)
+  value: 0.04
+  from: summary
+  path: main/loo_op_lr_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.LR.loso_speed.mean
+  where_in_paper: Table 6, LOSO-speed, LR
+  value: 0.892
+  from: summary
+  path: main/loso_speed_lr_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.LR.loso_speed.sd
+  where_in_paper: Table 6, LOSO-speed, LR (SD)
+  value: 0.059
+  from: summary
+  path: main/loso_speed_lr_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.LR.loso_torque.mean
+  where_in_paper: Table 6, LOSO-torque, LR
+  value: 0.963
+  from: summary
+  path: main/loso_torque_lr_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.LR.loso_torque.sd
+  where_in_paper: Table 6, LOSO-torque, LR (SD)
+  value: 0.026
+  from: summary
+  path: main/loso_torque_lr_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.LR.case.mean
+  where_in_paper: Table 6, Config.-out, LR
+  value: 0.953
+  from: summary
+  path: cases/case_lr_leave-fault-case-out_summary.json
+  key: fold_macro_f1_mean
+- id: T6.LR.case.sd
+  where_in_paper: Table 6, Config.-out, LR (SD)
+  value: 0.035
+  from: summary
+  path: cases/case_lr_leave-fault-case-out_summary.json
+  key: fold_macro_f1_std
+- id: T6.LR.strict.pooled
+  where_in_paper: Table 6, Strict, LR
+  value: 0.972
+  from: summary
+  path: cases/strict_lr_unseen_OP_AND_unseen_case_summary.json
+  key: pooled_macro_f1
+- id: S74.case.pooled
+  where_in_paper: Sec. 7.4, config-out over all records
+  value: 0.954
+  from: summary
+  path: cases/case_lr_leave-fault-case-out_summary.json
+  key: pooled_macro_f1
+- id: T6.RF.filecv.mean
+  where_in_paper: Table 6, File-group CV, RF (5 seeds)
+  value: 0.98
+  from: summary
+  path: rf_seed*/main/filecv_rf_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.RF.filecv.sd
+  where_in_paper: Table 6, File-group CV, RF (SD, 5 seeds)
+  value: 0.019
+  from: summary
+  path: rf_seed*/main/filecv_rf_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.RF.loo_op.mean
+  where_in_paper: Table 6, LOO-OP, RF (5 seeds)
+  value: 0.986
+  from: summary
+  path: rf_seed*/main/loo_op_rf_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.RF.loo_op.sd
+  where_in_paper: Table 6, LOO-OP, RF (SD, 5 seeds)
+  value: 0.02
+  from: summary
+  path: rf_seed*/main/loo_op_rf_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.RF.loso_speed.mean
+  where_in_paper: Table 6, LOSO-speed, RF (5 seeds)
+  value: 0.951
+  from: summary
+  path: rf_seed*/main/loso_speed_rf_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.RF.loso_speed.sd
+  where_in_paper: Table 6, LOSO-speed, RF (SD, 5 seeds)
+  value: 0.046
+  from: summary
+  path: rf_seed*/main/loso_speed_rf_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.RF.loso_torque.mean
+  where_in_paper: Table 6, LOSO-torque, RF (5 seeds)
+  value: 0.981
+  from: summary
+  path: rf_seed*/main/loso_torque_rf_nested_summary.json
+  key: fold_macro_f1_mean
+- id: T6.RF.loso_torque.sd
+  where_in_paper: Table 6, LOSO-torque, RF (SD, 5 seeds)
+  value: 0.012
+  from: summary
+  path: rf_seed*/main/loso_torque_rf_nested_summary.json
+  key: fold_macro_f1_std
+- id: T6.RF.case.mean
+  where_in_paper: Table 6, Config.-out, RF (5 seeds)
+  value: 0.968
+  from: summary
+  path: rf_seed*/cases/case_rf_leave-fault-case-out_summary.json
+  key: fold_macro_f1_mean
+- id: T6.RF.case.sd
+  where_in_paper: Table 6, Config.-out, RF (SD, 5 seeds)
+  value: 0.036
+  from: summary
+  path: rf_seed*/cases/case_rf_leave-fault-case-out_summary.json
+  key: fold_macro_f1_std
+- id: T6.CI.LR.filecv.low
+  where_in_paper: Table 6 CI, filecv, LR
+  value: 0.948
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: filecv
+    method: LR
+- id: T6.CI.LR.filecv.high
+  where_in_paper: Table 6 CI, filecv, LR
+  value: 1.0
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: filecv
+    method: LR
+- id: T6.CI.LR.loo_op.low
+  where_in_paper: Table 6 CI, loo_op, LR
+  value: 0.957
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loo_op
+    method: LR
+- id: T6.CI.LR.loo_op.high
+  where_in_paper: Table 6 CI, loo_op, LR
+  value: 0.991
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loo_op
+    method: LR
+- id: T6.CI.LR.loso_speed.low
+  where_in_paper: Table 6 CI, loso_speed, LR
+  value: 0.841
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loso_speed
+    method: LR
+- id: T6.CI.LR.loso_speed.high
+  where_in_paper: Table 6 CI, loso_speed, LR
+  value: 0.939
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loso_speed
+    method: LR
+- id: T6.CI.LR.loso_torque.low
+  where_in_paper: Table 6 CI, loso_torque, LR
+  value: 0.925
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loso_torque
+    method: LR
+- id: T6.CI.LR.loso_torque.high
+  where_in_paper: Table 6 CI, loso_torque, LR
+  value: 0.995
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loso_torque
+    method: LR
+- id: T6.CI.LR.case.low
+  where_in_paper: Table 6 CI, case, LR
+  value: 0.903
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: case
+    method: LR
+- id: T6.CI.LR.case.high
+  where_in_paper: Table 6 CI, case, LR
+  value: 0.987
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: case
+    method: LR
+- id: T6.CI.RF.filecv.low
+  where_in_paper: Table 6 CI, filecv, RF
+  value: 0.951
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: filecv
+    method: RF
+- id: T6.CI.RF.filecv.high
+  where_in_paper: Table 6 CI, filecv, RF
+  value: 1.0
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: filecv
+    method: RF
+- id: T6.CI.RF.loo_op.low
+  where_in_paper: Table 6 CI, loo_op, RF
+  value: 0.962
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loo_op
+    method: RF
+- id: T6.CI.RF.loo_op.high
+  where_in_paper: Table 6 CI, loo_op, RF
+  value: 1.0
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loo_op
+    method: RF
+- id: T6.CI.RF.loso_speed.low
+  where_in_paper: Table 6 CI, loso_speed, RF
+  value: 0.915
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loso_speed
+    method: RF
+- id: T6.CI.RF.loso_speed.high
+  where_in_paper: Table 6 CI, loso_speed, RF
+  value: 0.978
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loso_speed
+    method: RF
+- id: T6.CI.RF.loso_torque.low
+  where_in_paper: Table 6 CI, loso_torque, RF
+  value: 0.955
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loso_torque
+    method: RF
+- id: T6.CI.RF.loso_torque.high
+  where_in_paper: Table 6 CI, loso_torque, RF
+  value: 1.0
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loso_torque
+    method: RF
+- id: T6.CI.RF.case.low
+  where_in_paper: Table 6 CI, case, RF
+  value: 0.934
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: case
+    method: RF
+- id: T6.CI.RF.case.high
+  where_in_paper: Table 6 CI, case, RF
+  value: 0.991
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: case
+    method: RF
+- id: S72.mcnemar.loso_speed.LRonly
+  where_in_paper: Sec. 7.2, McNemar LOSO-speed, LR only correct
+  value: 4
+  from: csv
+  path: ../tables/ci_results.csv
+  column: mcnemar_only_first_correct
+  where:
+    analysis: loso_speed
+    method: LR - RF
+- id: S72.mcnemar.loso_speed.RFonly
+  where_in_paper: Sec. 7.2, McNemar LOSO-speed, RF only correct
+  value: 22
+  from: csv
+  path: ../tables/ci_results.csv
+  column: mcnemar_only_second_correct
+  where:
+    analysis: loso_speed
+    method: LR - RF
+- id: S78.LR-ResNet20.diff
+  where_in_paper: Sec. 7.8, LR - ResNet1D 20 kHz
+  value: 0.046
+  from: csv
+  path: ../tables/ci_results.csv
+  column: macro_f1
+  where:
+    analysis: loo_op
+    method: LR - resnet1d@20kHz
+- id: S78.LR-ResNet20.low
+  where_in_paper: Sec. 7.8, CI low
+  value: 0.024
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_low
+  where:
+    analysis: loo_op
+    method: LR - resnet1d@20kHz
+- id: S78.LR-ResNet20.high
+  where_in_paper: Sec. 7.8, CI high
+  value: 0.073
+  from: csv
+  path: ../tables/ci_results.csv
+  column: ci_high
+  where:
+    analysis: loo_op
+    method: LR - resnet1d@20kHz
+- id: S78.ensemble.mcnemar_p
+  where_in_paper: Sec. 7.8, McNemar LR vs ResNet1D ensemble
+  value: 0.73
+  from: csv
+  path: ../tables/ci_results.csv
+  column: p_mcnemar
+  where:
+    analysis: loo_op
+    method: LR - resnet1d@20kHz
+  tol: 0.005
+- id: T5.before.loo_op.lr
+  where_in_paper: Table 5, before, loo_op, LR
+  value: 0.646
+  from: summary
+  path: diagnostic/PRE-fault_only__no_fault_present__loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.before.loo_op.rf
+  where_in_paper: Table 5, before, loo_op, RF
+  value: 0.726
+  from: summary
+  path: diagnostic/PRE-fault_only__no_fault_present__loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.before.case.lr
+  where_in_paper: Table 5, before, case, LR
+  value: 0.685
+  from: summary
+  path: diagnostic/PRE-fault_only__no_fault_present__case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.before.case.rf
+  where_in_paper: Table 5, before, case, RF
+  value: 0.718
+  from: summary
+  path: diagnostic/PRE-fault_only__no_fault_present__case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.after.loo_op.lr
+  where_in_paper: Table 5, after, loo_op, LR
+  value: 0.819
+  from: summary
+  path: diagnostic/POST-fault_only__fault_removed__loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.after.loo_op.rf
+  where_in_paper: Table 5, after, loo_op, RF
+  value: 0.852
+  from: summary
+  path: diagnostic/POST-fault_only__fault_removed__loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.after.case.lr
+  where_in_paper: Table 5, after, case, LR
+  value: 0.838
+  from: summary
+  path: diagnostic/POST-fault_only__fault_removed__case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.after.case.rf
+  where_in_paper: Table 5, after, case, RF
+  value: 0.842
+  from: summary
+  path: diagnostic/POST-fault_only__fault_removed__case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.segment_to_end.loo_op.lr
+  where_in_paper: Table 5, segment_to_end, loo_op, LR
+  value: 0.912
+  from: summary
+  path: diagnostic/manuscript_segment_preprocessing_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.segment_to_end.loo_op.rf
+  where_in_paper: Table 5, segment_to_end, loo_op, RF
+  value: 0.884
+  from: summary
+  path: diagnostic/manuscript_segment_preprocessing_loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.segment_to_end.case.lr
+  where_in_paper: Table 5, segment_to_end, case, LR
+  value: 0.884
+  from: summary
+  path: diagnostic/manuscript_segment_preprocessing_case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.segment_to_end.case.rf
+  where_in_paper: Table 5, segment_to_end, case, RF
+  value: 0.852
+  from: summary
+  path: diagnostic/manuscript_segment_preprocessing_case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.fault_interval.loo_op.lr
+  where_in_paper: Table 5, fault_interval, loo_op, LR
+  value: 0.972
+  from: summary
+  path: diagnostic/fault_interval_only_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.fault_interval.loo_op.rf
+  where_in_paper: Table 5, fault_interval, loo_op, RF
+  value: 0.856
+  from: summary
+  path: diagnostic/fault_interval_only_loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.fault_interval.case.lr
+  where_in_paper: Table 5, fault_interval, case, LR
+  value: 0.954
+  from: summary
+  path: diagnostic/fault_interval_only_case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.fault_interval.case.rf
+  where_in_paper: Table 5, fault_interval, case, RF
+  value: 0.861
+  from: summary
+  path: diagnostic/fault_interval_only_case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.referenced.loo_op.lr
+  where_in_paper: Table 5, referenced, loo_op, LR
+  value: 0.977
+  from: summary
+  path: diagnostic/delta__fault_-_own_baseline__proposed__loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.referenced.loo_op.rf
+  where_in_paper: Table 5, referenced, loo_op, RF
+  value: 0.986
+  from: summary
+  path: diagnostic/delta__fault_-_own_baseline__proposed__loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.referenced.case.lr
+  where_in_paper: Table 5, referenced, case, LR
+  value: 0.958
+  from: summary
+  path: diagnostic/delta__fault_-_own_baseline__proposed__case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.referenced.case.rf
+  where_in_paper: Table 5, referenced, case, RF
+  value: 0.954
+  from: summary
+  path: diagnostic/delta__fault_-_own_baseline__proposed__case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.control_not_ref.loo_op.lr
+  where_in_paper: Table 5, control_not_ref, loo_op, LR
+  value: 0.639
+  from: summary
+  path: diagnostic/CONTROL_late_pre-fault_not_referenced_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.control_not_ref.loo_op.rf
+  where_in_paper: Table 5, control_not_ref, loo_op, RF
+  value: 0.588
+  from: summary
+  path: diagnostic/CONTROL_late_pre-fault_not_referenced_loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.control_not_ref.case.lr
+  where_in_paper: Table 5, control_not_ref, case, LR
+  value: 0.634
+  from: summary
+  path: diagnostic/CONTROL_late_pre-fault_not_referenced_case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.control_not_ref.case.rf
+  where_in_paper: Table 5, control_not_ref, case, RF
+  value: 0.657
+  from: summary
+  path: diagnostic/CONTROL_late_pre-fault_not_referenced_case_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.control_ref.loo_op.lr
+  where_in_paper: Table 5, control_ref, loo_op, LR
+  value: 0.542
+  from: summary
+  path: diagnostic/CONTROL_delta__late_pre-fault_-_baseline_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.control_ref.loo_op.rf
+  where_in_paper: Table 5, control_ref, loo_op, RF
+  value: 0.558
+  from: summary
+  path: diagnostic/CONTROL_delta__late_pre-fault_-_baseline_loo_op_rf_summary.json
+  key: pooled_macro_f1
+- id: T5.control_ref.case.lr
+  where_in_paper: Table 5, control_ref, case, LR
+  value: 0.574
+  from: summary
+  path: diagnostic/CONTROL_delta__late_pre-fault_-_baseline_case_lr_summary.json
+  key: pooled_macro_f1
+- id: T5.control_ref.case.rf
+  where_in_paper: Table 5, control_ref, case, RF
+  value: 0.546
+  from: summary
+  path: diagnostic/CONTROL_delta__late_pre-fault_-_baseline_case_rf_summary.json
+  key: pooled_macro_f1
+- id: S71.post_early
+  where_in_paper: Sec. 7.1, after fault removal 1.6-2.2 s (LOO-OP)
+  value: 0.842
+  from: summary
+  path: diagnostic/post_early_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: S71.post_late
+  where_in_paper: Sec. 7.1, after fault removal 2.3-2.9 s (LOO-OP)
+  value: 0.731
+  from: summary
+  path: diagnostic/post_late_loo_op_lr_summary.json
+  key: pooled_macro_f1
+- id: S71.perm.observed
+  where_in_paper: Sec. 7.1, permutation test observed
+  value: 0.708
+  from: json
+  path: permutation/summary.json
+  key: observed_macro_f1
+- id: S71.perm.mean
+  where_in_paper: Sec. 7.1, permutation null mean
+  value: 0.507
+  from: json
+  path: permutation/summary.json
+  key: null_mean
+- id: S71.perm.p95
+  where_in_paper: Sec. 7.1, permutation null 95th percentile
+  value: 0.602
+  from: json
+  path: permutation/summary.json
+  key: null_p95
+- id: S71.perm.p
+  where_in_paper: Sec. 7.1, permutation p
+  value: 0.01
+  from: json
+  path: permutation/summary.json
+  key: p_value
+- id: T7.LR.speed=1200
+  where_in_paper: Table 7, speed=1200, LR
+  value: 0.958
+  from: csv
+  path: main/loso_speed_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1200
+- id: T7.LR.speed=1500
+  where_in_paper: Table 7, speed=1500, LR
+  value: 0.902
+  from: csv
+  path: main/loso_speed_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1500
+- id: T7.LR.speed=1800
+  where_in_paper: Table 7, speed=1800, LR
+  value: 0.815
+  from: csv
+  path: main/loso_speed_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1800
+- id: T7.LR.torque_Nm=5.2
+  where_in_paper: Table 7, torque_Nm=5.2, LR
+  value: 0.944
+  from: csv
+  path: main/loso_torque_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: torque_Nm=5.2
+- id: T7.LR.torque_Nm=6.4
+  where_in_paper: Table 7, torque_Nm=6.4, LR
+  value: 1.0
+  from: csv
+  path: main/loso_torque_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: torque_Nm=6.4
+- id: T7.LR.torque_Nm=8.0
+  where_in_paper: Table 7, torque_Nm=8.0, LR
+  value: 0.944
+  from: csv
+  path: main/loso_torque_lr_nested_folds.csv
+  column: macro_f1
+  where:
+    fold: torque_Nm=8.0
+- id: T7.RF.speed=1200
+  where_in_paper: Table 7, speed=1200, RF (5 seeds)
+  value: 0.894
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: speed=1200
+- id: T7.RF.speed=1500
+  where_in_paper: Table 7, speed=1500, RF (5 seeds)
+  value: 0.972
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: speed=1500
+- id: T7.RF.speed=1800
+  where_in_paper: Table 7, speed=1800, RF (5 seeds)
+  value: 0.986
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: speed=1800
+- id: T7.RF.torque_Nm=5.2
+  where_in_paper: Table 7, torque_Nm=5.2, RF (5 seeds)
+  value: 0.972
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: torque_Nm=5.2
+- id: T7.RF.torque_Nm=6.4
+  where_in_paper: Table 7, torque_Nm=6.4, RF (5 seeds)
+  value: 0.997
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: torque_Nm=6.4
+- id: T7.RF.torque_Nm=8.0
+  where_in_paper: Table 7, torque_Nm=8.0, RF (5 seeds)
+  value: 0.972
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF
+  where:
+    held_out: torque_Nm=8.0
+- id: S73.speed.hz
+  where_in_paper: Sec. 7.3, LOSO-speed fixed bands
+  value: 0.892
+  from: summary
+  path: bands/loso_speed_lr_fixed-Hz-bands_nested_B__summary.json
+  key: fold_macro_f1_mean
+- id: S73.speed.ord
+  where_in_paper: Sec. 7.3, LOSO-speed order bands
+  value: 0.923
+  from: summary
+  path: bands/loso_speed_lr_order-bands_ord12__summary.json
+  key: fold_macro_f1_mean
+- id: S73.orig.hz
+  where_in_paper: Sec. 7.3, original preprocessing, fixed bands
+  value: 0.738
+  from: summary
+  path: bands/loso_speed_lr_manuscript-preproc_hz12_summary.json
+  key: fold_macro_f1_mean
+- id: S73.orig.ord
+  where_in_paper: Sec. 7.3, original preprocessing, order bands
+  value: 0.821
+  from: summary
+  path: bands/loso_speed_lr_manuscript-preproc_ord12_summary.json
+  key: fold_macro_f1_mean
+- id: S73.ord.speed=1200
+  where_in_paper: Sec. 7.3, order bands, speed=1200
+  value: 0.986
+  from: csv
+  path: bands/loso_speed_lr_order-bands_ord12__folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1200
+- id: S73.ord.speed=1500
+  where_in_paper: Sec. 7.3, order bands, speed=1500
+  value: 1.0
+  from: csv
+  path: bands/loso_speed_lr_order-bands_ord12__folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1500
+- id: S73.ord.speed=1800
+  where_in_paper: Sec. 7.3, order bands, speed=1800
+  value: 0.782
+  from: csv
+  path: bands/loso_speed_lr_order-bands_ord12__folds.csv
+  column: macro_f1
+  where:
+    fold: speed=1800
+- id: S74.phaseA.loo_op
+  where_in_paper: Sec. 7.4, phase A only, LOO-OP
+  value: 0.971
+  from: summary
+  path: phase_a/loo_op_lr_nested_phaseA_summary.json
+  key: fold_macro_f1_mean
+- id: S74.phaseA.case
+  where_in_paper: Sec. 7.4, phase A only, config-out
+  value: 0.95
+  from: summary
+  path: phase_a/case_lr_nested_phaseA_summary.json
+  key: fold_macro_f1_mean
+- id: T8.features/loo_op_lr_stat.mean
+  where_in_paper: Table 8, loo_op_lr_stat
+  value: 0.856
+  from: summary
+  path: features/loo_op_lr_stat_summary.json
+  key: fold_macro_f1_mean
+- id: T8.features/loo_op_lr_stat.sd
+  where_in_paper: Table 8, loo_op_lr_stat (SD)
+  value: 0.052
+  from: summary
+  path: features/loo_op_lr_stat_summary.json
+  key: fold_macro_f1_std
+- id: T8.features/loo_op_lr_spec.mean
+  where_in_paper: Table 8, loo_op_lr_spec
+  value: 0.977
+  from: summary
+  path: features/loo_op_lr_spec_summary.json
+  key: fold_macro_f1_mean
+- id: T8.features/loo_op_lr_spec.sd
+  where_in_paper: Table 8, loo_op_lr_spec (SD)
+  value: 0.029
+  from: summary
+  path: features/loo_op_lr_spec_summary.json
+  key: fold_macro_f1_std
+- id: T8.features/loo_op_lr_stat_spec.mean
+  where_in_paper: Table 8, loo_op_lr_stat_spec
+  value: 0.977
+  from: summary
+  path: features/loo_op_lr_stat_spec_summary.json
+  key: fold_macro_f1_mean
+- id: T8.features/loo_op_lr_stat_spec.sd
+  where_in_paper: Table 8, loo_op_lr_stat_spec (SD)
+  value: 0.04
+  from: summary
+  path: features/loo_op_lr_stat_spec_summary.json
+  key: fold_macro_f1_std
+- id: T8.channels/loo_op_lr_abc.mean
+  where_in_paper: Table 8, loo_op_lr_abc
+  value: 0.822
+  from: summary
+  path: channels/loo_op_lr_abc_summary.json
+  key: fold_macro_f1_mean
+- id: T8.channels/loo_op_lr_abc.sd
+  where_in_paper: Table 8, loo_op_lr_abc (SD)
+  value: 0.07
+  from: summary
+  path: channels/loo_op_lr_abc_summary.json
+  key: fold_macro_f1_std
+- id: T8.channels/loo_op_lr_abc_dq.mean
+  where_in_paper: Table 8, loo_op_lr_abc_dq
+  value: 0.958
+  from: summary
+  path: channels/loo_op_lr_abc_dq_summary.json
+  key: fold_macro_f1_mean
+- id: T8.channels/loo_op_lr_abc_dq.sd
+  where_in_paper: Table 8, loo_op_lr_abc_dq (SD)
+  value: 0.034
+  from: summary
+  path: channels/loo_op_lr_abc_dq_summary.json
+  key: fold_macro_f1_std
+- id: T8.channels/loo_op_lr_paper.mean
+  where_in_paper: Table 8, loo_op_lr_paper
+  value: 0.977
+  from: summary
+  path: channels/loo_op_lr_paper_summary.json
+  key: fold_macro_f1_mean
+- id: T8.channels/loo_op_lr_paper.sd
+  where_in_paper: Table 8, loo_op_lr_paper (SD)
+  value: 0.04
+  from: summary
+  path: channels/loo_op_lr_paper_summary.json
+  key: fold_macro_f1_std
+- id: T8.channels_ext/loo_op_lr_paper8_elec22.mean
+  where_in_paper: Table 8, loo_op_lr_paper8_elec22
+  value: 0.991
+  from: summary
+  path: channels_ext/loo_op_lr_paper8_elec22_summary.json
+  key: fold_macro_f1_mean
+- id: T8.channels_ext/loo_op_lr_paper8_elec22.sd
+  where_in_paper: Table 8, loo_op_lr_paper8_elec22 (SD)
+  value: 0.017
+  from: summary
+  path: channels_ext/loo_op_lr_paper8_elec22_summary.json
+  key: fold_macro_f1_std
+- id: T8.channels_ext/loo_op_lr_orig27.mean
+  where_in_paper: Table 8, loo_op_lr_orig27
+  value: 0.972
+  from: summary
+  path: channels_ext/loo_op_lr_orig27_summary.json
+  key: fold_macro_f1_mean
+- id: T8.channels_ext/loo_op_lr_orig27.sd
+  where_in_paper: Table 8, loo_op_lr_orig27 (SD)
+  value: 0.066
+  from: summary
+  path: channels_ext/loo_op_lr_orig27_summary.json
+  key: fold_macro_f1_std
+- id: T8.norm/loo_op_lr_manuscript__segment_z-score__non-causal_.mean
+  where_in_paper: Table 8, loo_op_lr_manuscript__segment_z-score__non-causal_
+  value: 0.963
+  from: summary
+  path: norm/loo_op_lr_manuscript__segment_z-score__non-causal__summary.json
+  key: fold_macro_f1_mean
+- id: T8.norm/loo_op_lr_manuscript__segment_z-score__non-causal_.sd
+  where_in_paper: Table 8, loo_op_lr_manuscript__segment_z-score__non-causal_ (SD)
+  value: 0.042
+  from: summary
+  path: norm/loo_op_lr_manuscript__segment_z-score__non-causal__summary.json
+  key: fold_macro_f1_std
+- id: T8.norm/loo_op_lr_window_z-score__causal_.mean
+  where_in_paper: Table 8, loo_op_lr_window_z-score__causal_
+  value: 0.967
+  from: summary
+  path: norm/loo_op_lr_window_z-score__causal__summary.json
+  key: fold_macro_f1_mean
+- id: T8.norm/loo_op_lr_window_z-score__causal_.sd
+  where_in_paper: Table 8, loo_op_lr_window_z-score__causal_ (SD)
+  value: 0.039
+  from: summary
+  path: norm/loo_op_lr_window_z-score__causal__summary.json
+  key: fold_macro_f1_std
+- id: T8.norm/loo_op_lr_raw_units.mean
+  where_in_paper: Table 8, loo_op_lr_raw_units
+  value: 0.958
+  from: summary
+  path: norm/loo_op_lr_raw_units_summary.json
+  key: fold_macro_f1_mean
+- id: T8.norm/loo_op_lr_raw_units.sd
+  where_in_paper: Table 8, loo_op_lr_raw_units (SD)
+  value: 0.035
+  from: summary
+  path: norm/loo_op_lr_raw_units_summary.json
+  key: fold_macro_f1_std
+- id: T8.norm/loo_op_lr_raw_units_-_own_baseline__proposed__causal_.mean
+  where_in_paper: Table 8, loo_op_lr_raw_units_-_own_baseline__proposed__causal_
+  value: 0.977
+  from: summary
+  path: norm/loo_op_lr_raw_units_-_own_baseline__proposed__causal__summary.json
+  key: fold_macro_f1_mean
+- id: T8.norm/loo_op_lr_raw_units_-_own_baseline__proposed__causal_.sd
+  where_in_paper: Table 8, loo_op_lr_raw_units_-_own_baseline__proposed__causal_ (SD)
+  value: 0.04
+  from: summary
+  path: norm/loo_op_lr_raw_units_-_own_baseline__proposed__causal__summary.json
+  key: fold_macro_f1_std
+- id: T8.bandwidth/loo_op_lr_8_kHz__hz12_.mean
+  where_in_paper: Table 8, loo_op_lr_8_kHz__hz12_
+  value: 0.977
+  from: summary
+  path: bandwidth/loo_op_lr_8_kHz__hz12__summary.json
+  key: fold_macro_f1_mean
+- id: T8.bandwidth/loo_op_lr_8_kHz__hz12_.sd
+  where_in_paper: Table 8, loo_op_lr_8_kHz__hz12_ (SD)
+  value: 0.04
+  from: summary
+  path: bandwidth/loo_op_lr_8_kHz__hz12__summary.json
+  key: fold_macro_f1_std
+- id: T8.bandwidth/loo_op_lr_band-limited_2.5_kHz__all_features_.mean
+  where_in_paper: Table 8, loo_op_lr_band-limited_2.5_kHz__all_features_
+  value: 0.986
+  from: summary
+  path: bandwidth/loo_op_lr_band-limited_2.5_kHz__all_features__summary.json
+  key: fold_macro_f1_mean
+- id: T8.bandwidth/loo_op_lr_band-limited_2.5_kHz__all_features_.sd
+  where_in_paper: Table 8, loo_op_lr_band-limited_2.5_kHz__all_features_ (SD)
+  value: 0.02
+  from: summary
+  path: bandwidth/loo_op_lr_band-limited_2.5_kHz__all_features__summary.json
+  key: fold_macro_f1_std
+- id: S76.lr.channel:Action_pi_q
+  where_in_paper: Sec. 7.6 / Fig. 11, LR channel:Action_pi_q
+  value: 0.211
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: lr
+    group: channel:Action_pi_q
+- id: S76.rf.channel:Action_pi_q
+  where_in_paper: Sec. 7.6 / Fig. 11, RF channel:Action_pi_q
+  value: 0.207
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: rf
+    group: channel:Action_pi_q
+- id: S76.lr.channel:Id
+  where_in_paper: Sec. 7.6 / Fig. 11, LR channel:Id
+  value: 0.061
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: lr
+    group: channel:Id
+- id: S76.lr.channel:Action_pi_d
+  where_in_paper: Sec. 7.6 / Fig. 11, LR channel:Action_pi_d
+  value: 0.023
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: lr
+    group: channel:Action_pi_d
+- id: S76.lr.family:band ratio
+  where_in_paper: Sec. 7.6 / Fig. 11, LR family:band ratio
+  value: 0.229
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: lr
+    group: family:band ratio
+- id: S76.rf.family:band ratio
+  where_in_paper: Sec. 7.6 / Fig. 11, RF family:band ratio
+  value: 0.043
+  from: csv
+  path: importance/importance_summary.csv
+  column: mean
+  where:
+    model: rf
+    group: family:band ratio
+- id: S77.lat.0.05.1
+  where_in_paper: Sec. 7.7, 1 window(s) of 0.05 s
+  value: 0.944
+  from: csv
+  path: latency/latency_curve.csv
+  column: macro_f1
+  where:
+    win_s: 0.05
+    n_windows: 1
+- id: S77.lat.0.05.3
+  where_in_paper: Sec. 7.7, 3 window(s) of 0.05 s
+  value: 0.977
+  from: csv
+  path: latency/latency_curve.csv
+  column: macro_f1
+  where:
+    win_s: 0.05
+    n_windows: 3
+- id: S77.lat.0.1.1
+  where_in_paper: Sec. 7.7, 1 window(s) of 0.1 s
+  value: 0.963
+  from: csv
+  path: latency/latency_curve.csv
+  column: macro_f1
+  where:
+    win_s: 0.1
+    n_windows: 1
+- id: S77.lat.0.2.1
+  where_in_paper: Sec. 7.7, 1 window(s) of 0.2 s
+  value: 0.954
+  from: csv
+  path: latency/latency_curve.csv
+  column: macro_f1
+  where:
+    win_s: 0.2
+    n_windows: 1
+- id: S77.all.0.05
+  where_in_paper: Sec. 7.7, all windows of 0.05 s
+  value: 0.986
+  from: summary
+  path: latency/loo_op_lr_win=0.05s_summary.json
+  key: fold_macro_f1_mean
+- id: S77.all.0.05.sd
+  where_in_paper: Sec. 7.7, all windows of 0.05 s (SD)
+  value: 0.028
+  from: summary
+  path: latency/loo_op_lr_win=0.05s_summary.json
+  key: fold_macro_f1_std
+- id: S77.all.0.1
+  where_in_paper: Sec. 7.7, all windows of 0.1 s
+  value: 0.977
+  from: summary
+  path: latency/loo_op_lr_win=0.1s_summary.json
+  key: fold_macro_f1_mean
+- id: S77.all.0.1.sd
+  where_in_paper: Sec. 7.7, all windows of 0.1 s (SD)
+  value: 0.04
+  from: summary
+  path: latency/loo_op_lr_win=0.1s_summary.json
+  key: fold_macro_f1_std
+- id: S77.all.0.2
+  where_in_paper: Sec. 7.7, all windows of 0.2 s
+  value: 0.953
+  from: summary
+  path: latency/loo_op_lr_win=0.2s_summary.json
+  key: fold_macro_f1_mean
+- id: S77.all.0.2.sd
+  where_in_paper: Sec. 7.7, all windows of 0.2 s (SD)
+  value: 0.046
+  from: summary
+  path: latency/loo_op_lr_win=0.2s_summary.json
+  key: fold_macro_f1_std
+- id: S77.noise.40
+  where_in_paper: Sec. 7.7, noise 40 dB
+  value: 0.977
+  from: summary
+  path: noise/loo_op_lr_test_SNR=40_dB_summary.json
+  key: fold_macro_f1_mean
+- id: S77.noise.30
+  where_in_paper: Sec. 7.7, noise 30 dB
+  value: 0.977
+  from: summary
+  path: noise/loo_op_lr_test_SNR=30_dB_summary.json
+  key: fold_macro_f1_mean
+- id: S77.noise.20
+  where_in_paper: Sec. 7.7, noise 20 dB
+  value: 0.915
+  from: summary
+  path: noise/loo_op_lr_test_SNR=20_dB_summary.json
+  key: fold_macro_f1_mean
+- id: S77.noise.10
+  where_in_paper: Sec. 7.7, noise 10 dB
+  value: 0.741
+  from: summary
+  path: noise/loo_op_lr_test_SNR=10_dB_summary.json
+  key: fold_macro_f1_mean
+- id: S77.noise.20.sd
+  where_in_paper: Sec. 7.7, noise 20 dB (SD)
+  value: 0.103
+  from: summary
+  path: noise/loo_op_lr_test_SNR=20_dB_summary.json
+  key: fold_macro_f1_std
+- id: S77.noise.10.sd
+  where_in_paper: Sec. 7.7, noise 10 dB (SD)
+  value: 0.129
+  from: summary
+  path: noise/loo_op_lr_test_SNR=10_dB_summary.json
+  key: fold_macro_f1_std
+- id: S79.ref.same
+  where_in_paper: Sec. 7.9, reference at the same operating point
+  value: 0.977
+  from: summary
+  path: refshift/loo_op_lr_fixed_Hz_bands_reference_at_the_same_operating_point_summary.json
+  key: fold_macro_f1_mean
+- id: S79.ref.torque
+  where_in_paper: Sec. 7.9, reference at another torque
+  value: 0.9
+  from: summary
+  path: refshift/loo_op_lr_fixed_Hz_bands_reference_torque_shifted__same_speed__summary.json
+  key: fold_macro_f1_mean
+- id: S79.ref.speed
+  where_in_paper: Sec. 7.9, reference at another speed
+  value: 0.499
+  from: summary
+  path: refshift/loo_op_lr_fixed_Hz_bands_reference_speed_shifted__same_torque__summary.json
+  key: fold_macro_f1_mean
+- id: S79.ref.speed.order
+  where_in_paper: Sec. 7.9, reference at another speed, order bands
+  value: 0.734
+  from: summary
+  path: refshift/loo_op_lr_order_bands_reference_speed_shifted__same_torque__summary.json
+  key: fold_macro_f1_mean
+- id: S54.lr_seed1
+  where_in_paper: Sec. 5.4, LR solver seed 1
+  value: 0.977
+  from: summary
+  path: lr_seeds/loo_op_lr_nested_seed=1_summary.json
+  key: fold_macro_f1_mean
+- id: S54.lr_seed2
+  where_in_paper: Sec. 5.4, LR solver seed 2
+  value: 0.977
+  from: summary
+  path: lr_seeds/loo_op_lr_nested_seed=2_summary.json
+  key: fold_macro_f1_mean
+- id: S54.lr_seed3
+  where_in_paper: Sec. 5.4, LR solver seed 3
+  value: 0.977
+  from: summary
+  path: lr_seeds/loo_op_lr_nested_seed=3_summary.json
+  key: fold_macro_f1_mean
+- id: S54.lr_seed4
+  where_in_paper: Sec. 5.4, LR solver seed 4
+  value: 0.977
+  from: summary
+  path: lr_seeds/loo_op_lr_nested_seed=4_summary.json
+  key: fold_macro_f1_mean
+- id: T10.cnn1d.5000.noref
+  where_in_paper: Table 10, cnn1d 5000 Hz
+  value: 0.899
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id001
+    model: cnn1d
+    fs: 5000
+    reference: false
+- id: T10.cnn1d.5000.noref.sd
+  where_in_paper: Table 10, cnn1d 5000 Hz (SD)
+  value: 0.079
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id001
+- id: T10.cnn_bilstm.5000.noref
+  where_in_paper: Table 10, cnn_bilstm 5000 Hz
+  value: 0.827
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id002
+    model: cnn_bilstm
+    fs: 5000
+    reference: false
+- id: T10.cnn_bilstm.5000.noref.sd
+  where_in_paper: Table 10, cnn_bilstm 5000 Hz (SD)
+  value: 0.108
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id002
+- id: T10.resnet1d.5000.noref
+  where_in_paper: Table 10, resnet1d 5000 Hz
+  value: 0.871
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id003
+    model: resnet1d
+    fs: 5000
+    reference: false
+- id: T10.resnet1d.5000.noref.sd
+  where_in_paper: Table 10, resnet1d 5000 Hz (SD)
+  value: 0.059
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id003
+- id: T10.cnn1d.20000.noref
+  where_in_paper: Table 10, cnn1d 20000 Hz
+  value: 0.902
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id004
+    model: cnn1d
+    fs: 20000
+    reference: false
+- id: T10.cnn1d.20000.noref.sd
+  where_in_paper: Table 10, cnn1d 20000 Hz (SD)
+  value: 0.072
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id004
+- id: T10.cnn_bilstm.20000.noref
+  where_in_paper: Table 10, cnn_bilstm 20000 Hz
+  value: 0.86
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id005
+    model: cnn_bilstm
+    fs: 20000
+    reference: false
+- id: T10.cnn_bilstm.20000.noref.sd
+  where_in_paper: Table 10, cnn_bilstm 20000 Hz (SD)
+  value: 0.062
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id005
+- id: T10.resnet1d.20000.noref
+  where_in_paper: Table 10, resnet1d 20000 Hz
+  value: 0.931
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id006
+    model: resnet1d
+    fs: 20000
+    reference: false
+- id: T10.resnet1d.20000.noref.sd
+  where_in_paper: Table 10, resnet1d 20000 Hz (SD)
+  value: 0.072
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id006
+- id: T10.cnn1d.5000.ref
+  where_in_paper: Table 10, cnn1d 5000 Hz + reference
+  value: 0.775
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id007
+    model: cnn1d
+    fs: 5000
+    reference: true
+- id: T10.cnn1d.5000.ref.sd
+  where_in_paper: Table 10, cnn1d 5000 Hz + reference (SD)
+  value: 0.138
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id007
+- id: T10.cnn_bilstm.5000.ref
+  where_in_paper: Table 10, cnn_bilstm 5000 Hz + reference
+  value: 0.734
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id008
+    model: cnn_bilstm
+    fs: 5000
+    reference: true
+- id: T10.cnn_bilstm.5000.ref.sd
+  where_in_paper: Table 10, cnn_bilstm 5000 Hz + reference (SD)
+  value: 0.107
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id008
+- id: T10.resnet1d.5000.ref
+  where_in_paper: Table 10, resnet1d 5000 Hz + reference
+  value: 0.798
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: mean
+  where: &id009
+    model: resnet1d
+    fs: 5000
+    reference: true
+- id: T10.resnet1d.5000.ref.sd
+  where_in_paper: Table 10, resnet1d 5000 Hz + reference (SD)
+  value: 0.102
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: sd
+  where: *id009
+- id: S78.resnet20.seed_min
+  where_in_paper: Sec. 7.8, ResNet1D 20 kHz seed range min
+  value: 0.889
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: seed_min
+  where:
+    model: resnet1d
+    fs: 20000
+    reference: false
+- id: S78.resnet20.seed_max
+  where_in_paper: Sec. 7.8, ResNet1D 20 kHz seed range max
+  value: 0.963
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: seed_max
+  where:
+    model: resnet1d
+    fs: 20000
+    reference: false
+- id: S78.resnet20.ensemble_correct
+  where_in_paper: Sec. 7.8, ResNet1D 20 kHz ensemble records correct
+  value: 213
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: ensemble_correct
+  where:
+    model: resnet1d
+    fs: 20000
+    reference: false
+- id: S78.resnet20.ensemble_f1
+  where_in_paper: Sec. 7.8, ResNet1D 20 kHz ensemble macro-F1
+  value: 0.986
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: ensemble_macro_f1
+  where:
+    model: resnet1d
+    fs: 20000
+    reference: false
+- id: S78.cnn20.ensemble_f1
+  where_in_paper: Sec. 7.8, 1D-CNN 20 kHz ensemble macro-F1
+  value: 0.958
+  from: csv
+  path: ../tables/table10_deep_learning.csv
+  column: ensemble_macro_f1
+  where:
+    model: cnn1d
+    fs: 20000
+    reference: false
+- id: T7.RF.speed=1200.min
+  where_in_paper: Table 7 note a, RF 1200 rpm range (min)
+  value: 0.74
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF min
+  where:
+    held_out: speed=1200
+- id: T7.RF.speed=1200.max
+  where_in_paper: Table 7 note a, RF 1200 rpm range (max)
+  value: 0.986
+  from: csv
+  path: ../tables/table7_speed_torque.csv
+  column: RF max
+  where:
+    held_out: speed=1200
+- id: T2.D01_D04.mean
+  where_in_paper: Table 2, D01-D04, mean
+  value: 6.31
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D01_D04
+  tol: 0.005
+- id: T2.D01_D04.min
+  where_in_paper: Table 2, D01-D04, min
+  value: 5.04
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D01_D04
+  tol: 0.005
+- id: T2.D01_D04.max
+  where_in_paper: Table 2, D01-D04, max
+  value: 7.6
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D01_D04
+  tol: 0.005
+- id: T2.D01_D04.correct_loo_op
+  where_in_paper: Table 2, D01-D04, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D01_D04
+  tol: 0.005
+- id: T2.D01_D04.correct_config_out
+  where_in_paper: Table 2, D01-D04, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D01_D04
+  tol: 0.005
+- id: T2.D02_D03.mean
+  where_in_paper: Table 2, D02-D03, mean
+  value: 3.95
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D02_D03
+  tol: 0.005
+- id: T2.D02_D03.min
+  where_in_paper: Table 2, D02-D03, min
+  value: 3.14
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D02_D03
+  tol: 0.005
+- id: T2.D02_D03.max
+  where_in_paper: Table 2, D02-D03, max
+  value: 4.77
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D02_D03
+  tol: 0.005
+- id: T2.D02_D03.correct_loo_op
+  where_in_paper: Table 2, D02-D03, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D02_D03
+  tol: 0.005
+- id: T2.D02_D03.correct_config_out
+  where_in_paper: Table 2, D02-D03, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D02_D03
+  tol: 0.005
+- id: T2.D05_D08.mean
+  where_in_paper: Table 2, D05-D08, mean
+  value: 6.31
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D05_D08
+  tol: 0.005
+- id: T2.D05_D08.min
+  where_in_paper: Table 2, D05-D08, min
+  value: 5.02
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D05_D08
+  tol: 0.005
+- id: T2.D05_D08.max
+  where_in_paper: Table 2, D05-D08, max
+  value: 7.6
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D05_D08
+  tol: 0.005
+- id: T2.D05_D08.correct_loo_op
+  where_in_paper: Table 2, D05-D08, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D05_D08
+  tol: 0.005
+- id: T2.D05_D08.correct_config_out
+  where_in_paper: Table 2, D05-D08, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D05_D08
+  tol: 0.005
+- id: T2.D06_D07.mean
+  where_in_paper: Table 2, D06-D07, mean
+  value: 3.95
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D06_D07
+  tol: 0.005
+- id: T2.D06_D07.min
+  where_in_paper: Table 2, D06-D07, min
+  value: 3.14
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D06_D07
+  tol: 0.005
+- id: T2.D06_D07.max
+  where_in_paper: Table 2, D06-D07, max
+  value: 4.75
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D06_D07
+  tol: 0.005
+- id: T2.D06_D07.correct_loo_op
+  where_in_paper: Table 2, D06-D07, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D06_D07
+  tol: 0.005
+- id: T2.D06_D07.correct_config_out
+  where_in_paper: Table 2, D06-D07, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D06_D07
+  tol: 0.005
+- id: T2.D09_D10.mean
+  where_in_paper: Table 2, D09-D10, mean
+  value: 1.49
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D09_D10
+  tol: 0.005
+- id: T2.D09_D10.min
+  where_in_paper: Table 2, D09-D10, min
+  value: 1.18
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D09_D10
+  tol: 0.005
+- id: T2.D09_D10.max
+  where_in_paper: Table 2, D09-D10, max
+  value: 1.79
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D09_D10
+  tol: 0.005
+- id: T2.D09_D10.correct_loo_op
+  where_in_paper: Table 2, D09-D10, correct_loo_op
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D09_D10
+  tol: 0.005
+- id: T2.D09_D10.correct_config_out
+  where_in_paper: Table 2, D09-D10, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D09_D10
+  tol: 0.005
+- id: T2.D11_D12.mean
+  where_in_paper: Table 2, D11-D12, mean
+  value: 1.49
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D11_D12
+  tol: 0.005
+- id: T2.D11_D12.min
+  where_in_paper: Table 2, D11-D12, min
+  value: 1.19
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D11_D12
+  tol: 0.005
+- id: T2.D11_D12.max
+  where_in_paper: Table 2, D11-D12, max
+  value: 1.8
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D11_D12
+  tol: 0.005
+- id: T2.D11_D12.correct_loo_op
+  where_in_paper: Table 2, D11-D12, correct_loo_op
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D11_D12
+  tol: 0.005
+- id: T2.D11_D12.correct_config_out
+  where_in_paper: Table 2, D11-D12, correct_config_out
+  value: 0.78
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D11_D12
+  tol: 0.005
+- id: T2.D13_D16.mean
+  where_in_paper: Table 2, D13-D16, mean
+  value: 6.29
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D13_D16
+  tol: 0.005
+- id: T2.D13_D16.min
+  where_in_paper: Table 2, D13-D16, min
+  value: 5.03
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D13_D16
+  tol: 0.005
+- id: T2.D13_D16.max
+  where_in_paper: Table 2, D13-D16, max
+  value: 7.57
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D13_D16
+  tol: 0.005
+- id: T2.D13_D16.correct_loo_op
+  where_in_paper: Table 2, D13-D16, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D13_D16
+  tol: 0.005
+- id: T2.D13_D16.correct_config_out
+  where_in_paper: Table 2, D13-D16, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D13_D16
+  tol: 0.005
+- id: T2.D14_D15.mean
+  where_in_paper: Table 2, D14-D15, mean
+  value: 3.94
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D14_D15
+  tol: 0.005
+- id: T2.D14_D15.min
+  where_in_paper: Table 2, D14-D15, min
+  value: 3.13
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D14_D15
+  tol: 0.005
+- id: T2.D14_D15.max
+  where_in_paper: Table 2, D14-D15, max
+  value: 4.75
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D14_D15
+  tol: 0.005
+- id: T2.D14_D15.correct_loo_op
+  where_in_paper: Table 2, D14-D15, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D14_D15
+  tol: 0.005
+- id: T2.D14_D15.correct_config_out
+  where_in_paper: Table 2, D14-D15, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D14_D15
+  tol: 0.005
+- id: T2.D17_D20.mean
+  where_in_paper: Table 2, D17-D20, mean
+  value: 6.33
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D17_D20
+  tol: 0.005
+- id: T2.D17_D20.min
+  where_in_paper: Table 2, D17-D20, min
+  value: 5.05
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D17_D20
+  tol: 0.005
+- id: T2.D17_D20.max
+  where_in_paper: Table 2, D17-D20, max
+  value: 7.61
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D17_D20
+  tol: 0.005
+- id: T2.D17_D20.correct_loo_op
+  where_in_paper: Table 2, D17-D20, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D17_D20
+  tol: 0.005
+- id: T2.D17_D20.correct_config_out
+  where_in_paper: Table 2, D17-D20, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D17_D20
+  tol: 0.005
+- id: T2.D18_D19.mean
+  where_in_paper: Table 2, D18-D19, mean
+  value: 3.92
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D18_D19
+  tol: 0.005
+- id: T2.D18_D19.min
+  where_in_paper: Table 2, D18-D19, min
+  value: 3.11
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D18_D19
+  tol: 0.005
+- id: T2.D18_D19.max
+  where_in_paper: Table 2, D18-D19, max
+  value: 4.73
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D18_D19
+  tol: 0.005
+- id: T2.D18_D19.correct_loo_op
+  where_in_paper: Table 2, D18-D19, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D18_D19
+  tol: 0.005
+- id: T2.D18_D19.correct_config_out
+  where_in_paper: Table 2, D18-D19, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D18_D19
+  tol: 0.005
+- id: T2.D21_D22.mean
+  where_in_paper: Table 2, D21-D22, mean
+  value: 1.5
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D21_D22
+  tol: 0.005
+- id: T2.D21_D22.min
+  where_in_paper: Table 2, D21-D22, min
+  value: 1.19
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D21_D22
+  tol: 0.005
+- id: T2.D21_D22.max
+  where_in_paper: Table 2, D21-D22, max
+  value: 1.8
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D21_D22
+  tol: 0.005
+- id: T2.D21_D22.correct_loo_op
+  where_in_paper: Table 2, D21-D22, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D21_D22
+  tol: 0.005
+- id: T2.D21_D22.correct_config_out
+  where_in_paper: Table 2, D21-D22, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D21_D22
+  tol: 0.005
+- id: T2.D23_D24.mean
+  where_in_paper: Table 2, D23-D24, mean
+  value: 1.49
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D23_D24
+  tol: 0.005
+- id: T2.D23_D24.min
+  where_in_paper: Table 2, D23-D24, min
+  value: 1.17
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D23_D24
+  tol: 0.005
+- id: T2.D23_D24.max
+  where_in_paper: Table 2, D23-D24, max
+  value: 1.81
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D23_D24
+  tol: 0.005
+- id: T2.D23_D24.correct_loo_op
+  where_in_paper: Table 2, D23-D24, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D23_D24
+  tol: 0.005
+- id: T2.D23_D24.correct_config_out
+  where_in_paper: Table 2, D23-D24, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D23_D24
+  tol: 0.005
+- id: T2.D01_D06.mean
+  where_in_paper: Table 2, D01-D06, mean
+  value: 7.61
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D01_D06
+  tol: 0.005
+- id: T2.D01_D06.min
+  where_in_paper: Table 2, D01-D06, min
+  value: 6.08
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D01_D06
+  tol: 0.005
+- id: T2.D01_D06.max
+  where_in_paper: Table 2, D01-D06, max
+  value: 9.16
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D01_D06
+  tol: 0.005
+- id: T2.D01_D06.correct_loo_op
+  where_in_paper: Table 2, D01-D06, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D01_D06
+  tol: 0.005
+- id: T2.D01_D06.correct_config_out
+  where_in_paper: Table 2, D01-D06, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D01_D06
+  tol: 0.005
+- id: T2.D01_D07.mean
+  where_in_paper: Table 2, D01-D07, mean
+  value: 11.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D01_D07
+  tol: 0.005
+- id: T2.D01_D07.min
+  where_in_paper: Table 2, D01-D07, min
+  value: 8.77
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D01_D07
+  tol: 0.005
+- id: T2.D01_D07.max
+  where_in_paper: Table 2, D01-D07, max
+  value: 13.24
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D01_D07
+  tol: 0.005
+- id: T2.D01_D07.correct_loo_op
+  where_in_paper: Table 2, D01-D07, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D01_D07
+  tol: 0.005
+- id: T2.D01_D07.correct_config_out
+  where_in_paper: Table 2, D01-D07, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D01_D07
+  tol: 0.005
+- id: T2.D04_D06.mean
+  where_in_paper: Table 2, D04-D06, mean
+  value: 2.16
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D04_D06
+  tol: 0.005
+- id: T2.D04_D06.min
+  where_in_paper: Table 2, D04-D06, min
+  value: 1.71
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D04_D06
+  tol: 0.005
+- id: T2.D04_D06.max
+  where_in_paper: Table 2, D04-D06, max
+  value: 2.6
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D04_D06
+  tol: 0.005
+- id: T2.D04_D06.correct_loo_op
+  where_in_paper: Table 2, D04-D06, correct_loo_op
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D04_D06
+  tol: 0.005
+- id: T2.D04_D06.correct_config_out
+  where_in_paper: Table 2, D04-D06, correct_config_out
+  value: 0.78
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D04_D06
+  tol: 0.005
+- id: T2.D04_D07.mean
+  where_in_paper: Table 2, D04-D07, mean
+  value: 5.04
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D04_D07
+  tol: 0.005
+- id: T2.D04_D07.min
+  where_in_paper: Table 2, D04-D07, min
+  value: 4.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D04_D07
+  tol: 0.005
+- id: T2.D04_D07.max
+  where_in_paper: Table 2, D04-D07, max
+  value: 6.06
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D04_D07
+  tol: 0.005
+- id: T2.D04_D07.correct_loo_op
+  where_in_paper: Table 2, D04-D07, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D04_D07
+  tol: 0.005
+- id: T2.D04_D07.correct_config_out
+  where_in_paper: Table 2, D04-D07, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D04_D07
+  tol: 0.005
+- id: T2.D11_D21.mean
+  where_in_paper: Table 2, D11-D21, mean
+  value: 17.06
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D11_D21
+  tol: 0.005
+- id: T2.D11_D21.min
+  where_in_paper: Table 2, D11-D21, min
+  value: 13.69
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D11_D21
+  tol: 0.005
+- id: T2.D11_D21.max
+  where_in_paper: Table 2, D11-D21, max
+  value: 20.43
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D11_D21
+  tol: 0.005
+- id: T2.D11_D21.correct_loo_op
+  where_in_paper: Table 2, D11-D21, correct_loo_op
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D11_D21
+  tol: 0.005
+- id: T2.D11_D21.correct_config_out
+  where_in_paper: Table 2, D11-D21, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D11_D21
+  tol: 0.005
+- id: T2.D11_D22.mean
+  where_in_paper: Table 2, D11-D22, mean
+  value: 18.31
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D11_D22
+  tol: 0.005
+- id: T2.D11_D22.min
+  where_in_paper: Table 2, D11-D22, min
+  value: 14.64
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D11_D22
+  tol: 0.005
+- id: T2.D11_D22.max
+  where_in_paper: Table 2, D11-D22, max
+  value: 21.99
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D11_D22
+  tol: 0.005
+- id: T2.D11_D22.correct_loo_op
+  where_in_paper: Table 2, D11-D22, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D11_D22
+  tol: 0.005
+- id: T2.D11_D22.correct_config_out
+  where_in_paper: Table 2, D11-D22, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D11_D22
+  tol: 0.005
+- id: T2.D12_D21.mean
+  where_in_paper: Table 2, D12-D21, mean
+  value: 16.03
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D12_D21
+  tol: 0.005
+- id: T2.D12_D21.min
+  where_in_paper: Table 2, D12-D21, min
+  value: 12.85
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D12_D21
+  tol: 0.005
+- id: T2.D12_D21.max
+  where_in_paper: Table 2, D12-D21, max
+  value: 19.25
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D12_D21
+  tol: 0.005
+- id: T2.D12_D21.correct_loo_op
+  where_in_paper: Table 2, D12-D21, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D12_D21
+  tol: 0.005
+- id: T2.D12_D21.correct_config_out
+  where_in_paper: Table 2, D12-D21, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D12_D21
+  tol: 0.005
+- id: T2.D12_D22.mean
+  where_in_paper: Table 2, D12-D22, mean
+  value: 17.27
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D12_D22
+  tol: 0.005
+- id: T2.D12_D22.min
+  where_in_paper: Table 2, D12-D22, min
+  value: 13.82
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D12_D22
+  tol: 0.005
+- id: T2.D12_D22.max
+  where_in_paper: Table 2, D12-D22, max
+  value: 20.69
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D12_D22
+  tol: 0.005
+- id: T2.D12_D22.correct_loo_op
+  where_in_paper: Table 2, D12-D22, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D12_D22
+  tol: 0.005
+- id: T2.D12_D22.correct_config_out
+  where_in_paper: Table 2, D12-D22, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D12_D22
+  tol: 0.005
+- id: T2.D13_D18.mean
+  where_in_paper: Table 2, D13-D18, mean
+  value: 7.24
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D13_D18
+  tol: 0.005
+- id: T2.D13_D18.min
+  where_in_paper: Table 2, D13-D18, min
+  value: 5.79
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D13_D18
+  tol: 0.005
+- id: T2.D13_D18.max
+  where_in_paper: Table 2, D13-D18, max
+  value: 8.69
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D13_D18
+  tol: 0.005
+- id: T2.D13_D18.correct_loo_op
+  where_in_paper: Table 2, D13-D18, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D13_D18
+  tol: 0.005
+- id: T2.D13_D18.correct_config_out
+  where_in_paper: Table 2, D13-D18, correct_config_out
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D13_D18
+  tol: 0.005
+- id: T2.D13_D19.mean
+  where_in_paper: Table 2, D13-D19, mean
+  value: 10.49
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D13_D19
+  tol: 0.005
+- id: T2.D13_D19.min
+  where_in_paper: Table 2, D13-D19, min
+  value: 8.37
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D13_D19
+  tol: 0.005
+- id: T2.D13_D19.max
+  where_in_paper: Table 2, D13-D19, max
+  value: 12.61
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D13_D19
+  tol: 0.005
+- id: T2.D13_D19.correct_loo_op
+  where_in_paper: Table 2, D13-D19, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D13_D19
+  tol: 0.005
+- id: T2.D13_D19.correct_config_out
+  where_in_paper: Table 2, D13-D19, correct_config_out
+  value: 0.78
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D13_D19
+  tol: 0.005
+- id: T2.D16_D18.mean
+  where_in_paper: Table 2, D16-D18, mean
+  value: 2.25
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D16_D18
+  tol: 0.005
+- id: T2.D16_D18.min
+  where_in_paper: Table 2, D16-D18, min
+  value: 1.8
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D16_D18
+  tol: 0.005
+- id: T2.D16_D18.max
+  where_in_paper: Table 2, D16-D18, max
+  value: 2.69
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D16_D18
+  tol: 0.005
+- id: T2.D16_D18.correct_loo_op
+  where_in_paper: Table 2, D16-D18, correct_loo_op
+  value: 0.89
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D16_D18
+  tol: 0.005
+- id: T2.D16_D18.correct_config_out
+  where_in_paper: Table 2, D16-D18, correct_config_out
+  value: 0.67
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D16_D18
+  tol: 0.005
+- id: T2.D16_D19.mean
+  where_in_paper: Table 2, D16-D19, mean
+  value: 5.19
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: mean
+  where:
+    case: D16_D19
+  tol: 0.005
+- id: T2.D16_D19.min
+  where_in_paper: Table 2, D16-D19, min
+  value: 4.13
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: min
+  where:
+    case: D16_D19
+  tol: 0.005
+- id: T2.D16_D19.max
+  where_in_paper: Table 2, D16-D19, max
+  value: 6.25
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: max
+  where:
+    case: D16_D19
+  tol: 0.005
+- id: T2.D16_D19.correct_loo_op
+  where_in_paper: Table 2, D16-D19, correct_loo_op
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_loo_op
+  where:
+    case: D16_D19
+  tol: 0.005
+- id: T2.D16_D19.correct_config_out
+  where_in_paper: Table 2, D16-D19, correct_config_out
+  value: 1.0
+  from: csv
+  path: ../tables/table2_configurations.csv
+  column: correct_config_out
+  where:
+    case: D16_D19
+  tol: 0.005

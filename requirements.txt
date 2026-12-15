@@ -1,0 +1,10 @@
+# Versions used for the published results (Windows PC, Python 3.11; nested RF and deep learning).
+# The LR analyses were also run with Python 3.13 / numpy 2.5.3 / pandas 3.0.5 / scipy 1.18.1 with identical results.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+pyyaml==6.0.3
+matplotlib==3.11.2
+torch==2.15.0
